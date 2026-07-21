@@ -1,0 +1,12 @@
+{
+  "projectId": "glacier-imc",
+  "appId": "1:741713095372:web:5c4b252862d2afd9997069",
+  "apiKey": "AIzaSyBiRxXgz8tCsmdhTxTWZlq-x9ARCgx1RUk",
+  "authDomain": "glacier-imc.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-glacierimc-b8df96db-f0ce-4b72-8a79-626ea0b6a7b5",
+  "storageBucket": "glacier-imc.firebasestorage.app",
+  "messagingSenderId": "741713095372",
+  "measurementId": "",
+  "oAuthClientId": "741713095372-9fnb245shidvcmoag84atfd7sga786lt.apps.googleusercontent.com",
+  "recaptchaSiteKey": ""
+}

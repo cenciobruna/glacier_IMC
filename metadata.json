@@ -1,0 +1,6 @@
+{
+  "name": "Glacier IMC",
+  "description": "Glacier IMC - Seu companheiro inteligente para monitoramento de peso e IMC com precisão glacial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

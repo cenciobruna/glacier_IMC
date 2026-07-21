@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "glacier-imc",
+    "imc": "glacier-imc"
+  },
+  "targets": {},
+  "etags": {}
+}
